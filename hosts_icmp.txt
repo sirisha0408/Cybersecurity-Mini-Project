@@ -1,0 +1,6 @@
+# Nmap 7.98 scan initiated Fri Dec 25 07:48:40 2026 as: nmap -sn -PE -oN hosts_icmp.txt 192.168.56.0/24
+Nmap scan report for 192.168.56.100
+Host is up (0.00089s latency).
+Nmap scan report for 192.168.56.101
+Host is up (0.013s latency).
+# Nmap done at Fri Dec 25 07:48:56 2026 -- 256 IP addresses (2 hosts up) scanned in 15.70 seconds

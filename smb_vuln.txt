@@ -1,0 +1,12 @@
+# Nmap 7.98 scan initiated Fri Dec 25 08:03:12 2026 as: nmap --script "smb-vuln* and not (dos or exploit)" -p 139,445 -oN smb_vuln.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0020s latency).
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Host script results:
+|_smb-vuln-ms10-061: false
+
+# Nmap done at Fri Dec 25 08:03:15 2026 -- 1 IP address (1 host up) scanned in 3.08 seconds

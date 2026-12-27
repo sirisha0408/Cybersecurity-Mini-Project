@@ -1,0 +1,10 @@
+# Nmap 7.98 scan initiated Fri Dec 25 08:18:30 2026 as: nmap --script telnet-encryption -p 23 -oN telnet.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0028s latency).
+
+PORT   STATE SERVICE
+23/tcp open  telnet
+| telnet-encryption: 
+|_  Telnet server does not support encryption
+
+# Nmap done at Fri Dec 25 08:18:31 2026 -- 1 IP address (1 host up) scanned in 0.66 seconds

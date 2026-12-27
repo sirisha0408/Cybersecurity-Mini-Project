@@ -1,0 +1,16 @@
+# Nmap 7.98 scan initiated Fri Dec 25 08:18:51 2026 as: nmap --script mysql-info -p 3306 -oN mysql.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0021s latency).
+
+PORT     STATE SERVICE
+3306/tcp open  mysql
+| mysql-info: 
+|   Protocol: 10
+|   Version: 5.0.51a-3ubuntu5
+|   Thread ID: 14
+|   Capabilities flags: 43564
+|   Some Capabilities: Support41Auth, SupportsTransactions, SwitchToSSLAfterHandshake, SupportsCompression, LongColumnFlag, Speaks41ProtocolNew, ConnectWithDatabase
+|   Status: Autocommit
+|_  Salt: T{3'j`$0e.S7X7HD]&Da
+
+# Nmap done at Fri Dec 25 08:18:52 2026 -- 1 IP address (1 host up) scanned in 0.60 seconds

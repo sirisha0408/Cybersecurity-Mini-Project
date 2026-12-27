@@ -1,0 +1,12 @@
+# Nmap 7.98 scan initiated Fri Dec 25 08:19:35 2026 as: nmap --script vnc-info -p 5900 -oN vnc.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0027s latency).
+
+PORT     STATE SERVICE
+5900/tcp open  vnc
+| vnc-info: 
+|   Protocol version: 3.3
+|   Security types: 
+|_    VNC Authentication (2)
+
+# Nmap done at Fri Dec 25 08:19:36 2026 -- 1 IP address (1 host up) scanned in 0.62 seconds
